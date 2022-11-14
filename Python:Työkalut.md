@@ -1,0 +1,7 @@
+# Python: Työkalut
+Tässä osassa asennamme Pythonin opiskelun aloittamiseen tarvittavat työkalut.
+## 1. Python IDLEn asennus
+Python IDLE on Pythonin yhdistetty editori, tulkkausohjelma ja konsoli. Asenna se menemällä ositteeseen https://www.python.org/downloads/ ja "Download the latest version for Windows"-otsikon alta löytyy nappi, jossa lukee "Download Python 3.x.y", jossa kenttien x ja y tilalla on numerot. Paina tätä nappia, odota kunnes Python IDLE on latautunut. Kun Python IDLE on latautunut, mene resurssienhallintaan, sieltä "Ladatut tiedostot" ja kaksoisklikkaa ylintä tiedostoa, jonka pitäisi olla Python IDLE asennusohjelma. Kun asennusohjelma aukeaa, ruksi kohta "Add python.exe to PATH". Paina sitten "Install Now". Kun Windows kysyy: "Sallitko tämän sovelluksen tehdä muutoksia laitteseen", vastaa "Kyllä". Tämän jälkeen Pythonin pitäisi asentua itsekseen.
+## 2. Pythonin käynnistys ja esimerkkiohjelma
+Hae Windowsin hakupalkista "idle" ja Python IDLEn pitäisi tulla näkyviin, käynnistä se ja valitse tiputusvalikosta "File" ==> "New File", klikkaa sitä, kirjoita nyt avautuvaan ikkunaan `print("Hello, World!")` ja tallenna tiedosto haluamaasi sijaintiin (Työpöytä suositeltava) nimellä helloworld (.py). Nyt valitse tiputusvalikosta "Run" ==> "Run Module" tai paina F5. Tässä vaiheessa pitäisi aueta ikkuna, jossa on ensin tekstiä, ja sitten teksti "Hello, World!"
+Seuraava: [==>]()
