@@ -3,7 +3,7 @@ Tässä vertailen ohjelmointikieliä muutamalla eri aspektilla, Oheessa taulukko
 
 | Nimi     | Nopeusluokka | Oppimisvaikeus | Suoritustapa (tyypillinen) | Linkki tutoriaaliin |
 |----------|--------------|----------------|----------------------------|---------------------|
-| Assembly | 10           | 8              | Käännös                    |                     |
+| Assembly | 10           | 10              | Käännös                    |                     |
 | C        | 9            | 9              | Käännös                    |                     |
 | C++      | 9            | 9              | Käännös                    |                     |
 | Rust     | 9            | 7              | Käännös                    |                     |
