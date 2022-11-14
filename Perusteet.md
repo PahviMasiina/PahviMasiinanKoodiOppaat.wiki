@@ -13,3 +13,4 @@ Yleisin ja mielestäni paras suoritustapa on suorittaa ohjelma binääritiedosto
 Tulkkaamisessa ajo-ohjelma ajaa koodin rivi kerrallaan, tässä kestää vähemmän kuin kääntämiseseen + suoritukseseen kuluva aika yhteensä, mutta enemmän kuin suorituksessa kuluva aika, joten tämä on hitain tapa suorittaa ohjelma. Esimerkkikielenä Python.
 ### 3. Virtuaalikoneessa ajaminen
 Tässä metodissa koodi käännestään ensin "pseudobinääritiedostoksi", joka sitten ajetaan virtuaalikoneessa, tulkaamisen tavoin. Tämä on hitaampi kuin binääritiedoston suorittaminen, mutta nopeampi kuin tulkkaaminen. Esimerkkikielenä Java.
+Seuraava: [==>]()
