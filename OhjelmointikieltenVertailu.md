@@ -7,7 +7,7 @@ Tässä vertailen muutamia ohjelmointikieliä muutamalla eri aspektilla, Oheessa
 | C         | 9            | 9              | Käännös                    |                     |
 | C++       | 9            | 9              | Käännös                    |                     |
 | Rust      | 9            | 7              | Käännös                    |                     |
-| Python    | 4            | 4              | Tulkkaus                   | [Python opas]()     |
+| Python    | 4            | 4              | Tulkkaus                   | [Python opas](https://github.com/PahviMasiina/PahviMasiinanKoodiOppaat/wiki/Python:Esittely)     |
 | Java      | 7            | 8              | Virtuaalikone              |                     |
 | C#        | 7            | 6              | Virtuaalikone              |                     |
 | Batch     | 2            | 3              | Tulkkaus                   |                     |
