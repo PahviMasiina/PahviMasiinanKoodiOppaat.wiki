@@ -28,4 +28,4 @@ Ensiksi paina yhtäaikaa CTRL + SHIFT + ESC. Sitten avautuvasta valikosta klikka
 * "raha ensin"-asenteesta.
 * syvästä päästä alottamisesta (esimerkiksi Unity, Godot tai Unreal engine).
 
-Seuraava osa [==>]()
+Seuraava osa: [==>]()
